@@ -1,6 +1,6 @@
 name: animated_to
 description: "AnimateTo animates its child to a new position requiring no calculation."
-version: 0.9.1
+version: 0.10.0
 homepage: https://github.com/chooyan-eng/animated_to
 topics:
   - animation
@@ -11,7 +11,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  motor: ^1.1.0
+  motor: ^2.0.0
 
 dev_dependencies:
   flutter_test:

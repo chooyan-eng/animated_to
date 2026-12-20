@@ -14,7 +14,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   animated_to:
     path: ../
-  motor: ^1.1.0
+  motor: ^2.0.0
   material_ui: ^1.4.0
 
 dev_dependencies:

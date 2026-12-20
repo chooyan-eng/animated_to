@@ -1,3 +1,6 @@
+## [0.10.0] - 2026.12.20
+- Updated `motor` to `^2.0.0`. If your app also depends on `motor` directly, upgrade it to 2.x as well. See [motor's migration guide](https://pub.dev/packages/motor/changelog) for its breaking changes.
+
 ## [0.9.1] - 2026.9.28
 - Migrated to Flutter's Material/Cupertino decoupling. The package itself now depends only on `package:flutter/widgets.dart`.
 
